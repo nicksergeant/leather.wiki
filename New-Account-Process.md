@@ -1,0 +1,1 @@
+This document details the ideas I've had for how a new account could be created.
