@@ -17,3 +17,5 @@ When the user clicks "Link your bank account", they are go into the [Plaid Link]
 For (3) where the user only wants future imported transactions, they'll also need to set a starting balance.
 
 Separate from the new-account-setup, I'm imagining a "Linked Accounts" settings UI where users could link/unlink `Plaid.Account`s to `Account`s at any time, since the only actual "linkage" should be handling a webhook of [imported transactions](https://github.com/nicksergeant/leather/wiki/Transaction-Importing) and turning them into `Transaction`s for the linked `Account`.
+
+Note: from a data perspective, I believe we also want a `Plaid.PlaidAccount` model, which stores the user's `access_token` and `public_token`, but maybe the new API changes that. For posterity, here's how I implemented that in leather-django: https://github.com/nicksergeant/leather-django/blob/master/leather/accounts/models.py#L8
