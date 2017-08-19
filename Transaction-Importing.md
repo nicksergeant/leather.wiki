@@ -1,0 +1,1 @@
+This page details some of the functional requirements for handling imported transactions.
